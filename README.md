@@ -66,6 +66,17 @@ and supporting tables.
 The model incorporates dimensional relationships to support
 financial aggregation, filtering and reporting.
 
+![Power BI Data Model](./Data_Model.png)
+
+## DAX Measures and Calculations
+
+The financial reporting model incorporates 25 DAX measures
+supporting financial aggregation, profitability analysis,
+cumulative balances, liquidity assessment and dynamic
+financial statement reporting.
+
+[![DAX Documentation](https://img.shields.io/badge/View_DAX_Measures-Technical_Documentation-008C95?style=for-the-badge)](./DAX_Measures.md)
+
 ---
 
 ## Financial Performance Analysis
