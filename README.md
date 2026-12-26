@@ -9,6 +9,10 @@
 
 ---
 
+## Project Report
+
+[![View Report](https://img.shields.io/badge/View_Financial_Analysis_Report-PDF-008C95?style=for-the-badge)](./Financial_Analysis_Report.pdf)
+
 ## Project Overview
 
 This project explores the financial performance and financial position
