@@ -25,6 +25,10 @@ statements, financial ratios and analytical visualisations.
 The analysis focuses on profitability, liquidity, operational
 performance and financial sustainability.
 
+## Financial Performance Snapshot
+
+![Financial Performance](./Financial_Preview.png)
+
 ## Business Objectives
 
 - Evaluate revenue and profitability across reporting periods.
