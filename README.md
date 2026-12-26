@@ -27,7 +27,7 @@ performance and financial sustainability.
 
 ## Financial Performance Snapshot
 
-Financial Performance <img width="1595" height="576" alt="Image Dec 26, 2026, 03_13_23 PM" src="https://github.com/user-attachments/assets/34f6ebdf-aa05-4d8f-9103-93385e2ed888" />
+<img width="1595" height="576" alt="Image Dec 26, 2026, 03_13_23 PM" src="https://github.com/user-attachments/assets/34f6ebdf-aa05-4d8f-9103-93385e2ed888" />
 
 
 ## Business Objectives
